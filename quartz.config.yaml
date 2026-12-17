@@ -10,6 +10,11 @@ configuration:
 plugins:
   - source: "@quartz-community/graph"
     enabled: false
+  # only module headings (h2) in the TOC, without the 21 repeated "Самоперевірка" h3
+  - source: "@quartz-community/table-of-contents"
+    enabled: true
+    options:
+      maxDepth: 2
   - source: "@quartz-community/footer"
     enabled: true
     options:
