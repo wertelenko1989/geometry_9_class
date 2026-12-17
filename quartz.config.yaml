@@ -1,6 +1,6 @@
 extends: default
 configuration:
-  pageTitle: Геометрія 9 клас
+  pageTitle: Алгебра і геометрія 9 клас
   locale: uk-UA
   baseUrl: wertelenko1989.github.io/geometry_9_class
   analytics: null
@@ -10,7 +10,7 @@ configuration:
 plugins:
   - source: "@quartz-community/graph"
     enabled: false
-  # only module headings (h2) in the TOC, without the 21 repeated "Самоперевірка" h3
+  # only module headings (h2) in the TOC, without the repeated "Самоперевірка" h3
   - source: "@quartz-community/table-of-contents"
     enabled: true
     options:
