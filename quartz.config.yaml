@@ -1,0 +1,17 @@
+extends: default
+configuration:
+  pageTitle: Геометрія 9 клас
+  locale: uk-UA
+  baseUrl: wertelenko1989.github.io/geometry_9_class
+  analytics: null
+  theme:
+    typography:
+      header: Source Sans Pro
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/wertelenko1989/geometry_9_class
